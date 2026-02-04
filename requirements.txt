@@ -1,0 +1,11 @@
+# Core dependencies
+python-telegram-bot>=21.0
+
+# For later: Solana integration
+# solana>=0.30.0
+# solders>=0.18.0
+
+# Development tools (optional)
+# pytest>=7.0
+# black>=23.0
+# mypy>=1.0
